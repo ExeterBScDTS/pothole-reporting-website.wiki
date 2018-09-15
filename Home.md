@@ -4,10 +4,11 @@ Welcome to the pothole-reporting-website wiki!
 This example program is intended to show how a design for an enterprise application can be turned into well structured and maintainable software through a series of design stages.
 
 # Tools used
-* JDK
-* GWT http://www.gwtproject.org/
+* JDK (Java 1.8)
 * Maven
-* Jetty
+* GWT http://www.gwtproject.org/
+* Jetty (included in GWT)
+* MongoDB (a NoSQL database, switching to another database is trivial)
 * Visual Studio Code
 
 # Getting familiar with the tools
