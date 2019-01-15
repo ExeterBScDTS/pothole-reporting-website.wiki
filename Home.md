@@ -1,7 +1,8 @@
 Welcome to the pothole-reporting-website wiki!
 
 # Purpose
-This example program is intended to show how a design for an enterprise application can be turned into well structured and maintainable software through a series of design stages.
+A teaching exercise.
+
 
 # Tools used
 * JDK (Java 1.8)
