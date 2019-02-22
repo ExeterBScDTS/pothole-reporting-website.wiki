@@ -12,6 +12,12 @@ A teaching exercise.
 * MongoDB (a NoSQL database, switching to another database is trivial)
 * Visual Studio Code
 
+# Building the demo
+
+Must install MongoDB as tests require this so Maven won't build package without it.
+
+See https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/ for Ubuntu
+
 # Getting familiar with the tools
 
 ## GWT
