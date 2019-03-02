@@ -18,6 +18,13 @@ Must install MongoDB as tests require this so Maven won't build package without 
 
 See https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/ for Ubuntu
 
+Or use Docker. Once Docker is installed on Windows, Mac, or Linux just run -
+
+```
+docker run -p 27017:27017 -d mongo:xenial
+```
+
+
 # Getting familiar with the tools
 
 ## GWT
